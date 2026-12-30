@@ -19,7 +19,7 @@ public class BillingService
     {
         if (coupon != null && coupon.ToUpper() == "SAVE10" && subtotal >= 1000)
         {
-            return subtotal * (10 / 100);
+            return subtotal * 0.10m;
         }
 
         return 0;
